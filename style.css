@@ -21,3 +21,20 @@ a { color: var(--link); }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 4px 20px 16px; margin-top: 20px; }
 .button { display: inline-block; background: var(--accent); color: var(--accent-ink); text-decoration: none; font-weight: 600; padding: 10px 18px; border-radius: 10px; margin-top: 6px; }
 footer { margin-top: 40px; color: var(--soft); font-size: 15px; }
+.site-nav { max-width: 760px; margin: 0 auto; padding: 20px 16px 0; display: flex; justify-content: flex-end; gap: 22px; }
+.site-nav a { color: var(--soft); text-decoration: none; font-size: 14px; }
+.site-nav a:hover { color: var(--link); text-decoration: underline; }
+main { max-width: 820px; padding-top: 24px; }
+header { padding: clamp(24px, 5vw, 46px); border: 1px solid var(--line); border-radius: 24px; background: linear-gradient(135deg, var(--card), color-mix(in srgb, var(--accent) 8%, var(--card))); box-shadow: 0 18px 50px rgba(24,32,45,.08); }
+header img { width: 84px; height: 84px; border-radius: 20px; }
+header h1 { font-size: clamp(34px, 5vw, 48px); letter-spacing: -.045em; }
+header p { margin-top: 7px; }
+h2 { margin-top: 34px; font-size: 23px; letter-spacing: -.025em; color: var(--link); }
+h3 { margin-top: 22px; font-size: 18px; letter-spacing: -.015em; }
+.card { padding: 8px 24px 21px; border-radius: 18px; box-shadow: 0 12px 34px rgba(24,32,45,.05); }
+.button { border-radius: 12px; padding: 12px 19px; transition: transform .16s ease, filter .16s ease; }
+.button:hover { transform: translateY(-2px); filter: brightness(1.06); }
+footer { border-top: 1px solid var(--line); padding-top: 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px 20px; }
+footer p { margin: 0; }
+@media (max-width: 560px) { main { padding-top: 18px; } .site-nav { justify-content: flex-start; gap: 17px; } header { align-items: flex-start; border-radius: 18px; padding: 21px; } header img { width: 60px; height: 60px; border-radius: 15px; } .card { padding-inline: 17px; } }
+@media (prefers-reduced-motion: reduce) { .button { transition: none; } .button:hover { transform: none; } }
