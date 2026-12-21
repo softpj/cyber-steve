@@ -1,0 +1,78 @@
+CYBER STEVE - PRESS FACT SHEET
+
+Name:          Cyber Steve
+Developer:     softpj
+Genre:         Puzzle adventure
+Platforms:     iPhone, iPad, Mac, Apple TV
+Release date:  iPhone and iPad: 16 December 2026
+               Mac: available now
+               Apple TV: coming soon
+Price:         iPhone and iPad: free to play with ads, with an optional
+               one-time US$6.99 purchase that removes them.
+               Mac and Apple TV: the first 15 levels are free; a one-time
+               Full Game purchase unlocks the rest. No ads.
+Languages:     English, French, German, Spanish, Italian,
+               Brazilian Portuguese, Japanese, Korean, Traditional Chinese
+App Store:     https://apps.apple.com/app/apple-store/id6836584563?pt=129718903&mt=8&ct=press
+Website:       https://softpj.github.io/cyber-steve/
+Press kit:     https://softpj.github.io/cyber-steve/press.html
+Press contact: softpj@icloud.com
+
+
+SHORT DESCRIPTION
+
+Getting Steve into trouble was easy. Getting him out is up to you. Cyber
+Steve is a puzzle adventure that's easy to pick up but gets seriously
+tricky as you go. Find the keys, dodge monsters, avoid traps and make your
+way to the exit, across 150 handcrafted puzzles in 10 worlds.
+
+
+LONG DESCRIPTION
+
+Getting Steve into trouble was easy. Getting him out is up to you.
+
+Meet Cyber Steve, a puzzle adventure that's easy to pick up but gets
+seriously tricky as you go.
+
+Find the keys, dodge monsters, avoid traps and make your way to the exit.
+Sounds simple? Just wait until the floors disappear, lasers block your path
+and the only way forward is to think a little differently.
+
+With 150 handcrafted puzzles across 10 unique worlds, every level brings a
+new challenge. Slide across ice, redirect lasers, navigate conveyor belts
+and discover clever ways to outsmart the obstacles in your way.
+
+Can you solve them all?
+
+Play a quick puzzle or settle in for a longer challenge. There are no lives
+to lose and no energy to refill. Just you, Steve and the next puzzle.
+
+
+FEATURES
+
+- 150 handcrafted puzzles: a gentle start, then a steady climb into
+  properly tricky territory.
+- 10 colourful worlds: each one brings new obstacles and new ways to think.
+- Monsters, traps and twists: secret routes, fake walls, fire, water and
+  floors that crack beneath you.
+- 3D worlds and original music: every world has its own look and its own
+  soundtrack.
+- Hints when you need them: a nudge in the right direction, never the
+  whole answer.
+- Touch, keyboard or controller: play the way you like, on every device.
+- Offline play and iCloud sync: no connection needed; your progress
+  follows you between devices.
+- Game Center achievements: show off every world you conquer.
+
+
+IN THIS KIT
+
+key-art/   Key art, 1920 x 1080 JPG (no text, no buttons)
+worlds/    One picture from each of the 10 worlds, 1920 x 1080 JPG
+iphone/    iPhone screenshots, 1206 x 2622 JPG
+ipad/      iPad screenshots, 2064 x 2752 JPG
+icon/      App icon, 1024 x 1024 and 256 x 256 PNG
+trailer    Watch or download it at https://softpj.github.io/cyber-steve/press.html#trailer
+
+The 10 worlds: 1 Intake, 2 Lockworks, 3 Flood Deck, 4 Depot, 5 Cold Storage,
+6 Conveyor Works, 7 Security, 8 Optics, 9 Fault Lines, 10 Kernel.
