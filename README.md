@@ -1,6 +1,6 @@
 # Cyber Steve
 
-Support and privacy pages for Cyber Steve, a key-and-door puzzle game for iPhone, iPad and Apple TV.
+Website, support and privacy pages for Cyber Steve, a puzzle adventure for iPhone, iPad, Mac and Apple TV.
 
-- Support: https://softpj.github.io/cyber-steve/
+- Site and support: https://softpj.github.io/cyber-steve/
 - Privacy policy: https://softpj.github.io/cyber-steve/privacy.html
